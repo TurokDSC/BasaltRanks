@@ -9,7 +9,7 @@ A Tyrant plugin by Turok_SS.
 
 Rank badge generator for Paper and Folia servers. It renders pixel-art badges and shows them in chat, above nametags and in the tab list, using a generated resource pack with bitmap fonts. Each badge is a Unicode character from the Private Use Area, so players see it as an image inside normal text.
 
-Current version: 2.2.0. Full usage guide in [DOCUMENTATION.md](DOCUMENTATION.md).
+Current version: 2.3.0. Full usage guide in [DOCUMENTATION.md](DOCUMENTATION.md).
 
 ## Features
 
@@ -56,7 +56,7 @@ Requires Java 21 and the included Gradle wrapper.
 ./gradlew clean shadowJar
 ```
 
-Output: `build/libs/BasaltRanks-2.2.0.jar`
+Output: `build/libs/BasaltRanks-2.3.0.jar`
 
 ## Modrinth review
 
@@ -66,7 +66,7 @@ The JAR published on Modrinth is obfuscated with ProGuard 7.6.1 (renaming only, 
 ./gradlew obfuscate
 ```
 
-Output: `build/obfuscated/BasaltRanks-2.2.0.jar`, plus the mapping file `build/obfuscated/proguard-mapping.txt`. Entry points (main class, event handlers, command executors, the PlaceholderAPI expansion and bStats) are kept unrenamed.
+Output: `build/obfuscated/BasaltRanks-2.3.0.jar`, plus the mapping file `build/obfuscated/proguard-mapping.txt`. Entry points (main class, event handlers, command executors, the PlaceholderAPI expansion and bStats) are kept unrenamed.
 
 ## License
 

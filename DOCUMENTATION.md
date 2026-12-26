@@ -1,6 +1,6 @@
 # BasaltRanks - Visual Rank Badge Generator
 
-**Version:** 2.0.0 | **Author:** Turok_SS | **API:** Paper 1.20.x - 26.x
+**Version:** 2.3.0 | **Author:** Turok_SS | **API:** Paper 1.20.x - 26.x
 **License:** All Rights Reserved (Free to use)
 
 ---
@@ -24,7 +24,7 @@ BasaltRanks generates pixel-art rank badges that display in chat, nametags, and 
 
 ## Installation
 
-1. Download `BasaltRanks-2.0.0.jar`
+1. Download `BasaltRanks-2.3.0.jar`
 2. Place in your server's `plugins/` folder
 3. Start/restart the server
 4. Edit `plugins/BasaltRanks/config.yml` to set your public IP under `resourcepack.server-ip`

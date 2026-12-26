@@ -264,7 +264,7 @@ function renderBadgeList() {
                         ${badge.borderColor ? `<span class="color-swatch" style="background:${badge.borderColor};" title="Border"></span>` : ''}
                         <span class="badge-card-text">P:${badge.priority}</span>
                         <span class="badge-style-tag">${styleLabel}</span>
-                        ${badge.animated ? `<span class="badge-style-tag" style="background:#FF6B00;">${(badge.animationType || 'none').toUpperCase()}</span>` : ''}
+                        ${badge.animated ? `<span class="badge-style-tag" style="background:#4A0080;">${(badge.animationType || 'none').toUpperCase()}</span>` : ''}
                     </div>
                 </div>
                 <div class="badge-card-actions">

@@ -1,5 +1,5 @@
 name: BasaltRanks
-version: '2.2.0'
+version: '2.3.0'
 main: dev.turok_ss.basaltranks.BasaltRanks
 description: Free visual rank badge generator for chat, nametags, and tab
 api-version: '1.20'

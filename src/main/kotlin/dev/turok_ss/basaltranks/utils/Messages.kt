@@ -19,7 +19,7 @@ object Messages {
         config = YamlConfiguration.loadConfiguration(file)
         prefix = config.getString(
             "prefix",
-            "<dark_gray>[<gradient:red:gold>BasaltRanks</gradient>]</dark_gray> <gray>"
+            "<dark_gray>[<#C084FC>BasaltRanks</#C084FC>]</dark_gray> <gray>"
         ) ?: ""
     }
 

@@ -187,7 +187,7 @@ class EditorGUI(private val plugin: BasaltRanks) : Listener {
         // Display Text (slot 10)
         inv.setItem(SLOT_DISPLAY_TEXT, createActionItem(
             Material.PAPER,
-            "<gold>Display Text",
+            "<#C084FC>Display Text",
             "display-text",
             "<gray>Current: <white>${session.displayText}",
             "",
@@ -198,7 +198,7 @@ class EditorGUI(private val plugin: BasaltRanks) : Listener {
         val bgMaterial = GUIBuilder.findClosestConcrete(session.bgColor)
         inv.setItem(SLOT_BG_COLOR, createActionItem(
             bgMaterial,
-            "<gold>Background Color",
+            "<#C084FC>Background Color",
             "bg-color",
             "<gray>Current: <white>${session.bgColor}",
             "",
@@ -209,7 +209,7 @@ class EditorGUI(private val plugin: BasaltRanks) : Listener {
         val textMaterial = findClosestDye(session.textColor)
         inv.setItem(SLOT_TEXT_COLOR, createActionItem(
             textMaterial,
-            "<gold>Text Color",
+            "<#C084FC>Text Color",
             "text-color",
             "<gray>Current: <white>${session.textColor}",
             "",
@@ -220,7 +220,7 @@ class EditorGUI(private val plugin: BasaltRanks) : Listener {
         val gradMaterial = session.gradientColor?.let { GUIBuilder.findClosestConcrete(it) } ?: Material.GRAY_CONCRETE
         inv.setItem(SLOT_GRADIENT_COLOR, createActionItem(
             gradMaterial,
-            "<gold>Gradient Color",
+            "<#C084FC>Gradient Color",
             "gradient-color",
             "<gray>Current: <white>${session.gradientColor ?: "none"}",
             "",
@@ -232,7 +232,7 @@ class EditorGUI(private val plugin: BasaltRanks) : Listener {
         val borderMaterial = if (session.borderColor != null) Material.IRON_BARS else Material.BARRIER
         inv.setItem(SLOT_BORDER_COLOR, createActionItem(
             borderMaterial,
-            "<gold>Border Color",
+            "<#C084FC>Border Color",
             "border-color",
             "<gray>Current: <white>${session.borderColor ?: "none"}",
             "",
@@ -243,7 +243,7 @@ class EditorGUI(private val plugin: BasaltRanks) : Listener {
         // Border Radius (slot 22)
         inv.setItem(SLOT_BORDER_RADIUS, createActionItem(
             Material.STONE_BUTTON,
-            "<gold>Border Radius: <white>${session.borderRadius}",
+            "<#C084FC>Border Radius: <white>${session.borderRadius}",
             "border-radius",
             "<gray>Range: 0-3",
             "",
@@ -253,7 +253,7 @@ class EditorGUI(private val plugin: BasaltRanks) : Listener {
         // Priority (slot 24)
         inv.setItem(SLOT_PRIORITY, createActionItem(
             Material.EXPERIENCE_BOTTLE,
-            "<gold>Priority: <white>${session.priority}",
+            "<#C084FC>Priority: <white>${session.priority}",
             "priority",
             "<gray>Higher = shown first",
             "",
@@ -264,7 +264,7 @@ class EditorGUI(private val plugin: BasaltRanks) : Listener {
         // Style (slot 29)
         inv.setItem(SLOT_STYLE, createActionItem(
             getStyleMaterial(session.style),
-            "<gold>Style: <white>${session.style.uppercase()}",
+            "<#C084FC>Style: <white>${session.style.uppercase()}",
             "style",
             "<gray>Styles: flat, 3d, glass, metallic, neon",
             "",
@@ -276,7 +276,7 @@ class EditorGUI(private val plugin: BasaltRanks) : Listener {
         val animLabel = if (session.animated) session.animationType.uppercase() else "NONE"
         inv.setItem(SLOT_ANIMATION_TYPE, createActionItem(
             animMaterial,
-            "<gold>Animation: <white>$animLabel",
+            "<#C084FC>Animation: <white>$animLabel",
             "animation-type",
             "<gray>Types: none, rainbow, pulse, glow, gradient_shift",
             "",
@@ -287,7 +287,7 @@ class EditorGUI(private val plugin: BasaltRanks) : Listener {
         if (session.animated) {
             inv.setItem(SLOT_ANIMATION_SPEED, createActionItem(
                 Material.CLOCK,
-                "<gold>Speed: <white>${session.animationSpeed}t",
+                "<#C084FC>Speed: <white>${session.animationSpeed}t",
                 "animation-speed",
                 "<gray>Ticks between frames (5-40)",
                 "<gray>Lower = faster",
@@ -299,7 +299,7 @@ class EditorGUI(private val plugin: BasaltRanks) : Listener {
             // Animation Frames (slot 32)
             inv.setItem(SLOT_ANIMATION_FRAMES, createActionItem(
                 Material.ITEM_FRAME,
-                "<gold>Frames: <white>${session.animationFrames}",
+                "<#C084FC>Frames: <white>${session.animationFrames}",
                 "animation-frames",
                 "<gray>Number of frames (2-8)",
                 "",
@@ -382,7 +382,7 @@ class EditorGUI(private val plugin: BasaltRanks) : Listener {
         val customHex = ItemStack(Material.PAPER).apply {
             editMeta { meta ->
                 meta.displayName(net.kyori.adventure.text.minimessage.MiniMessage.miniMessage()
-                    .deserialize("<gold>Custom Hex"))
+                    .deserialize("<#C084FC>Custom Hex"))
                 meta.lore(listOf(
                     net.kyori.adventure.text.minimessage.MiniMessage.miniMessage()
                         .deserialize("<gray>Type a custom <white>#RRGGBB</white> color"),

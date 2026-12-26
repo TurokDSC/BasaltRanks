@@ -11,7 +11,7 @@ buildscript {
 }
 
 group = "dev.turok_ss"
-version = "2.2.0"
+version = "2.3.0"
 
 repositories {
     mavenCentral()
@@ -43,7 +43,7 @@ tasks {
     shadowJar {
         archiveClassifier.set("")
         archiveBaseName.set("BasaltRanks")
-        archiveVersion.set("2.2.0")
+        archiveVersion.set("2.3.0")
         mergeServiceFiles()
         relocate("kotlin", "dev.turok_ss.basaltranks.libs.kotlin")
         relocate("org.bstats", "dev.turok_ss.basaltranks.libs.bstats")
@@ -105,7 +105,6 @@ tasks.register<proguard.gradle.ProGuardTask>("obfuscate") {
     dontwarn()
     dontoptimize()
     repackageclasses("dev.turok_ss.basaltranks.internal")
-    overloadaggressively()
     allowaccessmodification()
     adaptresourcefilecontents("plugin.yml")
 
@@ -137,19 +136,17 @@ modrinth {
     changelog.set("""
         ## BasaltRanks v${version}
 
-        ### New: Animated Badges
-        - 4 animation types: Rainbow, Pulse, Glow, Gradient Shift
-        - Configurable speed (5-40 ticks) and frame count (2-8)
-        - Animations visible in tab list and nametags
-        - Full GUI editor controls for animation
-        - Web editor animation support
-        - `/badge animate <id> <type|off> [speed] [frames]`
+        ### Fixed
+        - The plugin failed to load on Paper 1.21.4
 
-        ### Improvements
-        - Animation scheduler with zero overhead when no animated badges exist
-        - 10 PlaceholderAPI placeholders (including animated, animation_type)
-        - REST API supports animation fields
-        - Resource pack auto-includes animation frames
+        ### New look
+        - The web editor has a new design: darker, flatter and easier on the eyes, with purple accents
+        - In-game menus and messages now use light purple instead of gold
+        - Fonts are served by the plugin itself, so the editor looks the same without internet access
+
+        ### Good to know
+        - Your badges, player assignments, commands, permissions and API stay the same
+        - Servers updating from an earlier version keep the message colors in their own `messages.yml` and `config.yml`. To get the new ones, delete `messages.yml` and restart, or edit the colors by hand. Deleting it also discards your own changes to that file
 
         ### Requirements
         - Paper 1.20.x - 1.21.x (or Purpur/Folia)

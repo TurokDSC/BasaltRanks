@@ -279,7 +279,7 @@ class BadgeCommand(
             val assignedCount = badgeModule.getPlayerAssignmentCount(badge.id)
 
             val hoverLines = mutableListOf<String>()
-            hoverLines.add("<gold><bold>${badge.displayText}</bold></gold>")
+            hoverLines.add("<#C084FC><bold>${badge.displayText}</bold></#C084FC>")
             hoverLines.add("<dark_gray><strikethrough>          </strikethrough>")
             hoverLines.add("<gray>ID: <white>${badge.id}")
             hoverLines.add("<gray>Style: <white>${badge.style.uppercase()}")
@@ -304,7 +304,7 @@ class BadgeCommand(
 
             val hoverText = hoverLines.joinToString("<newline>").replace("'", "\\'")
 
-            val animTag = if (badge.animated) " <gold>⚡${badge.animationType.uppercase()}" else ""
+            val animTag = if (badge.animated) " <#C084FC>⚡${badge.animationType.uppercase()}" else ""
             sender.sendMessage(Messages.format(
                 "  <gray>- <hover:show_text:'$hoverText'><click:$clickTag:'$clickCmd'><white>${badge.id}</white> <dark_gray>\"${badge.displayText}\" <gray>[${badge.unicodeHex}] <dark_gray>${badge.style.uppercase()} P:${badge.priority}$animTag</click></hover>"
             ))
@@ -356,7 +356,7 @@ class BadgeCommand(
                 val badge = badgeModule.getBadge(badgeId)
                 val slotLabel = if (slot == "suffix") "suffix" else ""
                 onlinePlayer.sendMessage(Messages.format(
-                    "<gradient:gold:yellow>★</gradient> <gray>You received the <white>${badge?.displayText ?: badgeId}</white> <gray>${if (slotLabel.isNotEmpty()) "$slotLabel " else ""}badge!"
+                    "<#C084FC>★</#C084FC> <gray>You received the <white>${badge?.displayText ?: badgeId}</white> <gray>${if (slotLabel.isNotEmpty()) "$slotLabel " else ""}badge!"
                 ))
                 val titleTimes = Title.Times.times(
                     Duration.ofMillis(200),
@@ -364,7 +364,7 @@ class BadgeCommand(
                     Duration.ofMillis(500)
                 )
                 onlinePlayer.showTitle(Title.title(
-                    mm.deserialize("<gradient:gold:yellow>New Badge!</gradient>"),
+                    mm.deserialize("<#C084FC>New Badge!</#C084FC>"),
                     mm.deserialize("<gray>${badge?.displayText ?: badgeId}"),
                     titleTimes
                 ))

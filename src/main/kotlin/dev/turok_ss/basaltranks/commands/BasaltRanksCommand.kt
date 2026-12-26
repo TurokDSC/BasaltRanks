@@ -45,7 +45,7 @@ class BasaltRanksCommand(private val plugin: BasaltRanks) : CommandExecutor, Tab
         val webStatus = if (web) "<green>Active" else "<red>Inactive"
 
         sender.sendMessage(Messages.format(""))
-        sender.sendMessage(Messages.format("<dark_gray><strikethrough>      </strikethrough> <gradient:gold:yellow>BasaltRanks</gradient> <dark_gray><strikethrough>      </strikethrough>"))
+        sender.sendMessage(Messages.format("<dark_gray><strikethrough>      </strikethrough> <#C084FC>BasaltRanks</#C084FC> <dark_gray><strikethrough>      </strikethrough>"))
         sender.sendMessage(Messages.format("  <gray>Version: <white>$version"))
         sender.sendMessage(Messages.format("  <gray>Author: <white>Turok_SS <dark_gray>(Basalt)"))
         sender.sendMessage(Messages.format("  <gray>Modules: <white>$modules active"))

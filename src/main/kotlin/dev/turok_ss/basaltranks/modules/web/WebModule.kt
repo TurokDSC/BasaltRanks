@@ -179,7 +179,10 @@ class WebModule(private val plugin: BasaltRanks) : Module {
     // -----------------------------------------------
 
     private fun preloadResources() {
-        val files = listOf("index.html", "editor.css", "editor.js")
+        val files = listOf(
+            "index.html", "editor.css", "editor.js",
+            "fonts/space-grotesk.woff2", "fonts/inter.woff2", "fonts/jetbrains-mono.woff2"
+        )
         for (fileName in files) {
             val resource = plugin.getResource("web/$fileName")
             if (resource != null) {
@@ -217,6 +220,8 @@ class WebModule(private val plugin: BasaltRanks) : Module {
                 "editor.css" to "text/css; charset=utf-8"
             path.endsWith("/editor.js") || path.endsWith("/script.js") ->
                 "editor.js" to "application/javascript; charset=utf-8"
+            path.startsWith("/web/fonts/") && path.removePrefix("/web/") in cachedResources ->
+                path.removePrefix("/web/") to "font/woff2"
             path == "/favicon.ico" -> {
                 exchange.sendResponseHeaders(204, -1)
                 exchange.close()

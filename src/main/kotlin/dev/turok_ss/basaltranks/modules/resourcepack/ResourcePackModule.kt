@@ -89,7 +89,7 @@ class ResourcePackModule(private val plugin: BasaltRanks) : Module, Listener {
         forcePack = config.getBoolean("resourcepack.force-pack", true)
         promptMessage = config.getString(
             "resourcepack.prompt-message",
-            "<gold>This server uses custom rank badges. Accept the resource pack to see them!"
+            "<#C084FC>This server uses custom rank badges. Accept the resource pack to see them!"
         ) ?: ""
     }
 

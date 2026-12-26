@@ -1,4 +1,11 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/brand/tyrant-white.svg">
+  <img src="docs/brand/tyrant-purple.svg" alt="Tyrant" width="96">
+</picture>
+
 # BasaltRanks
+
+A Tyrant plugin by Turok_SS.
 
 Rank badge generator for Paper and Folia servers. It renders pixel-art badges and shows them in chat, above nametags and in the tab list, using a generated resource pack with bitmap fonts. Each badge is a Unicode character from the Private Use Area, so players see it as an image inside normal text.
 

@@ -31,7 +31,7 @@ resourcepack:
   # Force players to accept the resource pack
   force-pack: true
   # Prompt message shown when the pack is sent
-  prompt-message: "<gold>This server uses custom rank badges. Accept the resource pack to see them!"
+  prompt-message: "<#C084FC>This server uses custom rank badges. Accept the resource pack to see them!"
   # Auto-regenerate pack when badges change
   auto-regenerate: true
 

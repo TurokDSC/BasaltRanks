@@ -41,7 +41,7 @@ class TemplateGUI(private val plugin: BasaltRanks) : Listener {
 
         /** Category filter configuration */
         val CATEGORY_FILTERS = listOf(
-            CategoryFilter("all", Material.NETHER_STAR, "<gold>All Templates"),
+            CategoryFilter("all", Material.NETHER_STAR, "<#C084FC>All Templates"),
             CategoryFilter("staff", Material.DIAMOND_SWORD, "<red>Staff"),
             CategoryFilter("rank", Material.GOLD_INGOT, "<yellow>Rank"),
             CategoryFilter("special", Material.EMERALD, "<green>Special"),
